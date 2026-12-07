@@ -5,7 +5,7 @@ import Link from "next/link";
 import { QuantitySelector } from "@/components/product/QuantitySelector";
 import { FashionImage } from "@/components/shared/FashionImage";
 import { BAG_MAX_QTY, BAG_MIN_QTY, type BagLine } from "@/lib/bag";
-import { formatNgn } from "@/lib/utils";
+import { formatPrice } from "@/lib/utils";
 
 type BagItemProps = {
   line: BagLine;
@@ -44,7 +44,7 @@ export function BagItem({ line, onQuantityChange, onRemove }: BagItemProps) {
         ) : null}
         {line.product.price ? (
           <p className="mt-2 font-sans text-sm text-charcoal">
-            {formatNgn(line.product.price)}
+            {formatPrice(line.product.price)}
           </p>
         ) : null}
 

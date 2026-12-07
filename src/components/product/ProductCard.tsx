@@ -1,7 +1,7 @@
 import Link from "next/link";
 
 import { FashionImage } from "@/components/shared/FashionImage";
-import { formatNgn } from "@/lib/utils";
+import { formatPrice } from "@/lib/utils";
 import type { Product } from "@/types/product";
 
 type ProductCardProps = {
@@ -32,7 +32,7 @@ export function ProductCard({ product }: ProductCardProps) {
             </h3>
           </div>
           <p className="shrink-0 pt-5 font-sans text-[13px] text-charcoal">
-            {formatNgn(product.price)}
+            {formatPrice(product.price)}
           </p>
         </div>
         <p className="mt-3 font-sans text-[10px] tracking-[0.2em] uppercase text-stone opacity-0 transition-opacity duration-500 motion-safe:group-hover:opacity-100 motion-reduce:opacity-100">

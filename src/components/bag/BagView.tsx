@@ -6,7 +6,7 @@ import { BagItem } from "@/components/bag/BagItem";
 import { useBag } from "@/components/bag/BagProvider";
 import { Button } from "@/components/ui/button";
 import { readLastShopHref } from "@/lib/bag";
-import { formatNgn } from "@/lib/utils";
+import { formatPrice } from "@/lib/utils";
 import { getWhatsAppUrl } from "@/lib/whatsapp";
 
 export function BagView() {
@@ -106,7 +106,7 @@ export function BagView() {
               Estimated total
             </p>
             <p className="mt-2 font-serif text-3xl font-light text-charcoal">
-              {formatNgn(estimatedTotal)}
+              {formatPrice(estimatedTotal)}
             </p>
 
             <Button asChild size="lg" className="mt-10 w-full">

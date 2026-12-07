@@ -6,7 +6,7 @@ export const products: Product[] = [
     id: "amina-dress",
     slug: "the-amina-dress",
     name: "The Amina Dress",
-    price: 85000,
+    price: 55,
     category: "dresses",
     categoryLabel: "Dresses",
     description:
@@ -26,7 +26,7 @@ export const products: Product[] = [
     id: "sienna-set",
     slug: "the-sienna-set",
     name: "The Sienna Set",
-    price: 128000,
+    price: 80,
     category: "sets",
     categoryLabel: "Sets",
     description:
@@ -46,7 +46,7 @@ export const products: Product[] = [
     id: "nia-column",
     slug: "the-nia-column-dress",
     name: "The Nia Column Dress",
-    price: 95000,
+    price: 60,
     category: "dresses",
     categoryLabel: "Dresses",
     description:
@@ -66,7 +66,7 @@ export const products: Product[] = [
     id: "amara-blazer",
     slug: "the-amara-blazer",
     name: "The Amara Blazer",
-    price: 110000,
+    price: 70,
     category: "tailoring",
     categoryLabel: "Tailoring",
     description:
@@ -86,7 +86,7 @@ export const products: Product[] = [
     id: "zuri-coord",
     slug: "the-zuri-co-ord",
     name: "The Zuri Co-Ord",
-    price: 98000,
+    price: 65,
     category: "sets",
     categoryLabel: "Sets",
     description:
@@ -106,7 +106,7 @@ export const products: Product[] = [
     id: "elara-gown",
     slug: "the-elara-gown",
     name: "The Elara Gown",
-    price: 185000,
+    price: 115,
     category: "dresses",
     categoryLabel: "Dresses",
     description:
@@ -126,7 +126,7 @@ export const products: Product[] = [
     id: "kesi-wrap",
     slug: "the-kesi-wrap-dress",
     name: "The Kesi Wrap Dress",
-    price: 78000,
+    price: 50,
     category: "dresses",
     categoryLabel: "Dresses",
     description:
@@ -146,7 +146,7 @@ export const products: Product[] = [
     id: "imani-trousers",
     slug: "the-imani-tailored-trousers",
     name: "The Imani Tailored Trousers",
-    price: 72000,
+    price: 45,
     category: "tailoring",
     categoryLabel: "Tailoring",
     description:

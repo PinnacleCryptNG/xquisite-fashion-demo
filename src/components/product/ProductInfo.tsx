@@ -9,7 +9,7 @@ import { QuantitySelector } from "@/components/product/QuantitySelector";
 import { SizeSelector } from "@/components/product/SizeSelector";
 import { Button } from "@/components/ui/button";
 import { shopHref } from "@/data/shop-collections";
-import { formatNgn } from "@/lib/utils";
+import { formatPrice } from "@/lib/utils";
 import { getWhatsAppUrl, productEnquiryMessage } from "@/lib/whatsapp";
 import type { Product, ProductSize } from "@/types/product";
 
@@ -51,7 +51,7 @@ export function ProductInfo({ product }: ProductInfoProps) {
         {product.name}
       </h1>
       <p className="mt-5 font-sans text-base text-charcoal">
-        {formatNgn(product.price)}
+        {formatPrice(product.price)}
       </p>
       <p className="mt-8 max-w-md font-sans text-[15px] leading-[1.75] font-light text-stone">
         {product.description}
