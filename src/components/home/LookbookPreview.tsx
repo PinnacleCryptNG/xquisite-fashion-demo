@@ -37,7 +37,7 @@ export function LookbookPreview() {
                     ? "(max-width: 1024px) 100vw, 50vw"
                     : "(max-width: 1024px) 50vw, 25vw"
                 }
-                className={index === 0 ? "h-full min-h-[320px] sm:min-h-[480px]" : ""}
+                className={index === 0 ? "h-full sm:min-h-[480px]" : ""}
               />
             </div>
           ))}
