@@ -1,6 +1,6 @@
 import { getProductBySlug } from "@/data/products";
 import { shopHref } from "@/data/shop-collections";
-import { formatNgn } from "@/lib/utils";
+import { formatPrice } from "@/lib/utils";
 import type { Product, ProductSize } from "@/types/product";
 
 export const BAG_STORAGE_KEY = "xquisite-edit";
@@ -143,7 +143,7 @@ export function bagEnquiryMessage(lines: BagLine[]) {
 
   const total = bagEstimatedTotal(lines);
   const totalLine =
-    total > 0 ? `\n\nEstimated total: ${formatNgn(total)}` : "";
+    total > 0 ? `\n\nEstimated total: ${formatPrice(total)}` : "";
 
   return `Hello XQUISITE,\n\nI'd like to enquire about the following pieces:\n\n${list}${totalLine}\n\nThank you.`;
 }
