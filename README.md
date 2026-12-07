@@ -83,6 +83,6 @@ The enquiry message lists each piece, size, quantity, and an estimated total. Wh
 ## Footer
 
 ```
-© 2026 XQUISITE-FASHION. Portfolio Demo by Pinnacle
-Developed by Pinnacle
+© 2026 XQUISITE-FASHION. Portfolio Demo by Shwarz Labs
+Developed by Shwarz Labs
 ```
