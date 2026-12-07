@@ -10,7 +10,7 @@ export function BrandStory() {
       <div className="mx-auto grid max-w-[1600px] items-center lg:grid-cols-[0.9fr_1.1fr]">
         <div className="px-5 py-20 sm:px-8 sm:py-24 lg:px-12 lg:py-28">
           <p className="font-sans text-[11px] tracking-[0.28em] uppercase text-stone">
-            Rooted in Nigeria. Made for her.
+            Rooted in Africa. Made for her.
           </p>
           <h2 className="mt-5 font-serif text-5xl leading-[0.95] font-light tracking-tight text-charcoal sm:text-6xl">
             Made for her.

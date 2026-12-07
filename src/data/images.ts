@@ -4,7 +4,7 @@
  * Replace files in /public/images with house photography later.
  * Keep the same `src` paths, or update them here in one place.
  *
- * Art direction: contemporary Nigerian womenswear.
+ * Art direction: contemporary African womenswear.
  * Do not add menswear, masculine-coded stock, flags, maps, or Ankara-as-cliché.
  */
 
@@ -17,12 +17,12 @@ export type SiteImage = {
 export const siteImages = {
   hero: {
     src: "/images/v2/hero.png",
-    alt: "XQUISITE campaign — a Nigerian woman in an ivory column dress, standing in a contemporary architectural interior",
+    alt: "XQUISITE campaign — a Black woman in an ivory column dress, standing in a contemporary architectural interior",
     usage: "Homepage hero. Full-length contemporary womenswear.",
   },
   editorial: {
     src: "/images/v2/editorial.png",
-    alt: "XQUISITE editorial — a Nigerian woman in black tailored co-ords walking through a sunlit studio",
+    alt: "XQUISITE editorial — a Black woman in black tailored co-ords walking through a sunlit studio",
     usage: "Homepage campaign statement.",
   },
   about: {
@@ -32,28 +32,28 @@ export const siteImages = {
   },
   brandPortrait: {
     src: "/images/v2/brand-portrait.png",
-    alt: "Close editorial portrait of a Nigerian woman with a sculpted afro, wearing a black high-neck top",
+    alt: "Close editorial portrait of a Black woman with a sculpted afro, wearing a black high-neck top",
     usage: "About page hero.",
   },
   collections: {
     newArrivals: {
       src: "/images/v2/collections/new-arrivals.png",
-      alt: "New arrivals — a Nigerian woman in an ivory tailored set",
+      alt: "New arrivals — a Black woman in an ivory tailored set",
       usage: "Collection panel: New Arrivals.",
     },
     dresses: {
       src: "/images/v2/collections/dresses.png",
-      alt: "Dresses — a Nigerian woman in a charcoal midi dress, studio light",
+      alt: "Dresses — a Black woman in a charcoal midi dress, studio light",
       usage: "Collection panel: Dresses.",
     },
     sets: {
       src: "/images/v2/collections/sets.png",
-      alt: "Sets — a Nigerian woman in an ivory wrap blouse and camel trousers",
+      alt: "Sets — a Black woman in an ivory wrap blouse and camel trousers",
       usage: "Collection panel: Sets.",
     },
     tailoring: {
       src: "/images/v2/collections/tailoring.png",
-      alt: "Tailoring — a Nigerian woman in an ivory blazer over a black column dress",
+      alt: "Tailoring — a Black woman in an ivory blazer over a black column dress",
       usage: "Collection panel: Tailoring.",
     },
   },
@@ -61,7 +61,7 @@ export const siteImages = {
     amina: [
       {
         src: "/images/v2/products/amina-1.png",
-        alt: "The Amina Dress — a Nigerian woman in a cream wrap midi, sunlit interior",
+        alt: "The Amina Dress — a Black woman in a cream wrap midi, sunlit interior",
         usage: "Product: The Amina Dress, primary editorial.",
       },
       {
@@ -73,7 +73,7 @@ export const siteImages = {
     sienna: [
       {
         src: "/images/v2/products/sienna-1.png",
-        alt: "The Sienna Set — a Nigerian woman in a taupe cropped top and midi skirt",
+        alt: "The Sienna Set — a Black woman in a taupe cropped top and midi skirt",
         usage: "Product: The Sienna Set, primary.",
       },
       {
@@ -85,7 +85,7 @@ export const siteImages = {
     nia: [
       {
         src: "/images/v2/products/nia-1.png",
-        alt: "The Nia Column Dress — a Nigerian woman in a long black column silhouette",
+        alt: "The Nia Column Dress — a Black woman in a long black column silhouette",
         usage: "Product: The Nia Column Dress, primary.",
       },
       {
@@ -97,7 +97,7 @@ export const siteImages = {
     amara: [
       {
         src: "/images/v2/products/amara-1.png",
-        alt: "The Amara Blazer — a Nigerian woman in a sand tailored trouser suit",
+        alt: "The Amara Blazer — a Black woman in a sand tailored trouser suit",
         usage: "Product: The Amara Blazer, primary.",
       },
       {
@@ -109,7 +109,7 @@ export const siteImages = {
     zuri: [
       {
         src: "/images/v2/products/zuri-1.png",
-        alt: "The Zuri Co-Ord — a Nigerian woman in a cream shirt and trouser set",
+        alt: "The Zuri Co-Ord — a Black woman in a cream shirt and trouser set",
         usage: "Product: The Zuri Co-Ord, primary.",
       },
       {
@@ -121,7 +121,7 @@ export const siteImages = {
     elara: [
       {
         src: "/images/v2/products/elara-1.png",
-        alt: "The Elara Gown — a Nigerian woman in an espresso off-shoulder evening gown",
+        alt: "The Elara Gown — a Black woman in an espresso off-shoulder evening gown",
         usage: "Product: The Elara Gown, primary.",
       },
       {
@@ -133,7 +133,7 @@ export const siteImages = {
     kesi: [
       {
         src: "/images/v2/products/kesi-1.png",
-        alt: "The Kesi Wrap Dress — a Nigerian woman in a charcoal wrap midi by a window",
+        alt: "The Kesi Wrap Dress — a Black woman in a charcoal wrap midi by a window",
         usage: "Product: The Kesi Wrap Dress, primary.",
       },
       {

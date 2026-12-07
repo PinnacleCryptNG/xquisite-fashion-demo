@@ -123,7 +123,7 @@ export function MobileMenuPanel({
           id={descriptionId}
           className="mt-3 font-sans text-[10px] tracking-[0.28em] uppercase text-stone"
         >
-          Nigeria · Contemporary womenswear
+          Contemporary womenswear
         </p>
       </div>
       <button
